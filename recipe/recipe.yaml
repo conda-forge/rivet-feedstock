@@ -28,7 +28,7 @@ source:
     - fix-rivet-mkhtml-crash-on-python-older-than-3.13.patch
 
 build:
-  number: 1
+  number: 2
   skip:
     - win
 

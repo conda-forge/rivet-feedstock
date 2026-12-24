@@ -15,7 +15,7 @@ cxx_compiler_version:
 fastjet_contrib:
 - '1'
 fastjet_cxx:
-- '3.5'
+- '3.6'
 hepmc3:
 - '3.3'
 macos_machine:
